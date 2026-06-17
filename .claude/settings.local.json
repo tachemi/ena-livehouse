@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd \"C:\\\\Users\\\\komiy\\\\ena-livehouse\"; $npm = \\(Get-Command npm\\).Source; Write-Host \"npm: $npm\"; Start-Process -FilePath $npm -ArgumentList \"run\",\"dev\" -WorkingDirectory \"C:\\\\Users\\\\komiy\\\\ena-livehouse\" -NoNewWindow; Start-Sleep -Seconds 10)",
+      "PowerShell(Receive-Job *)"
+    ]
+  }
+}
